@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;font-family:'Plus Jakarta Sans',sans-serif;-webkit-tap-highlight-color:transparent;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#0b1c30","primary-container":"#00855d","surface":"#f8f9ff","on-tertiary-fixed-variant":"#004e5c","outline-variant":"#bccac0","background":"#f8f9ff","on-secondary":"#ffffff","on-secondary-container":"#5c647a","surface-container-low":"#eff4ff","tertiary":"#006577","on-tertiary-fixed":"#001f26","primary":"#006948","surface-container-lowest":"#ffffff","on-primary-fixed":"#002114","surface-container":"#e5eeff","surface-container-high":"#dce9ff","secondary":"#565e74","secondary-fixed-dim":"#bec6e0","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-secondary-fixed-variant":"#3f465c","surface-variant":"#d3e4fe","error-container":"#ffdad6","on-primary-fixed-variant":"#005137","on-secondary-fixed":"#131b2e","secondary-fixed":"#dae2fd","primary-fixed":"#85f8c4","secondary-container":"#dae2fd","inverse-on-surface":"#eaf1ff","on-primary-container":"#f5fff7","on-error":"#ffffff","inverse-surface":"#213145","surface-bright":"#f8f9ff","inverse-primary":"#68dba9","tertiary-container":"#008096","on-surface":"#0b1c30","tertiary-fixed":"#acedff","on-surface-variant":"#3d4a42","on-tertiary-container":"#f9fdff","surface-tint":"#006c4a","on-error-container":"#93000a","on-primary":"#ffffff","tertiary-fixed-dim":"#4cd7f6","on-tertiary":"#ffffff","primary-fixed-dim":"#68dba9","surface-dim":"#cbdbf5","outline":"#6d7a72"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-lg":"1.5rem","margin":"1rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"2rem","space-sm":"0.5rem"},"fontFamily":{"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-lg":["26px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-full antialiased selection:bg-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(11,28,48,0.06)]"><div class="h-20 px-4 flex items-center justify-between gap-2"><div class="flex items-center gap-2 min-w-0"><img alt="VoltShare Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCAyXY-ah_vUuuwTQEqKSb__AE-f9gOnKv2m82G-w4THs8ydGEKz_nqBkPc3vnjyj33tH6PfNqvO8M-fv5szzRtqWYn2GbTOeKeXO-lEG79BQ1pbQtvLsJ-lDoq8eE5XwrSVzqHPIBmiBfs70h4uQkbVTH6gU1gqISOzpfHR3NAh4N9_TAxMo9nPj9ltJ3TCXkkhwyF8MxxEl9V5HipK6DLajG6lMb0m23_SrdviRo"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-primary tracking-wider uppercase leading-none font-bold">VoltShare</span><span class="font-headline-sm text-headline-sm text-on-surface truncate leading-tight">Explore</span></div></div><div class="flex items-center gap-2 flex-shrink-0"><button class="h-9 px-3 rounded-full bg-surface-container flex items-center gap-1.5 shadow-[inset_0_1px_2px_rgba(11,28,48,0.05)] hover:bg-surface-container-high transition-colors" id="role-switch-btn" type="button"><span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(0,105,72,0.6)] animate-pulse"></span><span class="font-label-md text-label-md text-on-surface font-semibold" id="role-label">Borrower</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">swap_horiz</span></button><button class="w-11 h-11 flex items-center justify-center rounded-full active:scale-95 transition-transform" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhV8UYTkk_AWYfl4nemo0acNdTmKqiJG9g8kZo0PTlPQBw-roX8gKozWV608W8pTGVhN__5aw9j2sEuc4h99RqOPelpPGXsUwwXycGSfCbZUZjqYDvu7WkXR6bCAOFKKhPx8iGLMtOJmJW9xSuik1HAwC32ZuzAmRpZPByziFEJw3PFV3UybnW5GpxSw_66CDQsi2Gvh1gdzs3H5IsOcnewo2Siv-i3HwWNfWbRQ"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full relative select-none">
+<!-- Map Simulation Viewport Container -->
+<div class="relative w-full h-[620px] overflow-hidden bg-surface-container-low">
+<!-- Stylized Austin Downtown Vector Map Canvas -->
+<svg class="absolute inset-0 w-full h-full object-cover" preserveaspectratio="xMidYMid slice" viewbox="0 0 420 620" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="coloradoRiver" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#acedff" stop-opacity="0.85"></stop>
+<stop offset="100%" stop-color="#4cd7f6" stop-opacity="0.9"></stop>
+</lineargradient>
+<pattern height="40" id="cityGrid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" opacity="0.6" stroke="#dce9ff" stroke-width="1.2"></path>
+</pattern>
+</defs>
+<!-- Landmass Base -->
+<rect fill="#eff4ff" height="100%" width="100%"></rect>
+<rect fill="url(#cityGrid)" height="100%" width="100%"></rect>
+<!-- Green / Parkland Areas (Zilker Park, Butler Shores, Pease District) -->
+<path d="M-10,380 C30,360 80,410 130,440 C170,465 190,510 170,550 C140,610 60,630 -10,610 Z" fill="#85f8c4" fill-opacity="0.25"></path>
+<path d="M280,40 C340,30 380,70 410,120 C420,180 390,200 350,190 C300,180 270,120 280,40 Z" fill="#85f8c4" fill-opacity="0.22"></path>
+<circle cx="210" cy="180" fill="#85f8c4" fill-opacity="0.18" r="34"></circle>
+<!-- Lady Bird Lake / Colorado River Meander -->
+<path d="M-20,320 C60,335 120,290 190,300 C270,312 330,350 440,330 L440,380 C330,405 260,360 180,355 C110,350 50,395 -20,375 Z" fill="url(#coloradoRiver)"></path>
+<!-- Major Highways & Arterials (MoPac, I-35, Congress Ave, Cesar Chavez) -->
+<!-- I-35 / Main Transit -->
+<path d="M330,-20 L310,640" stroke="#ffffff" stroke-linecap="round" stroke-width="10"></path>
+<path d="M330,-20 L310,640" stroke="#bec6e0" stroke-linecap="round" stroke-width="6"></path>
+<!-- Congress Avenue Corridor -->
+<path d="M205,-20 L215,640" stroke="#ffffff" stroke-linecap="round" stroke-width="8"></path>
+<path d="M205,-20 L215,640" stroke="#bccac0" stroke-linecap="round" stroke-width="4"></path>
+<!-- Cesar Chavez & Riverside -->
+<path d="M-20,270 C100,285 240,265 440,280" stroke="#ffffff" stroke-width="8"></path>
+<path d="M-20,270 C100,285 240,265 440,280" stroke="#bec6e0" stroke-width="4"></path>
+<path d="M-20,400 C110,410 230,385 440,430" stroke="#ffffff" stroke-width="7"></path>
+<path d="M-20,400 C110,410 230,385 440,430" stroke="#bec6e0" stroke-width="3"></path>
+<!-- Neighborhood Street Mesh -->
+<path d="M 60,60 L 320,60 M 40,110 L 320,110 M 20,160 L 320,160 M 30,210 L 320,210" stroke="#dce9ff" stroke-width="2.5"></path>
+<path d="M 30,460 L 400,460 M 40,510 L 400,510 M 40,560 L 390,560" stroke="#dce9ff" stroke-width="2"></path>
+<path d="M 80,20 L 80,270 M 140,20 L 140,270 M 260,20 L 260,270" stroke="#dce9ff" stroke-width="2"></path>
+<path d="M 100,410 L 100,600 M 150,400 L 150,600 M 270,390 L 270,600" stroke="#dce9ff" stroke-width="2"></path>
+<!-- Soft Area Placenames -->
+<text fill="#5c647a" font-family="Plus Jakarta Sans" font-size="9" font-weight="700" letter-spacing="1.5" x="50" y="240">DOWNTOWN AUSTIN</text>
+<text fill="#006577" font-family="Plus Jakarta Sans" font-size="9" font-weight="600" letter-spacing="0.8" x="145" y="340">LADY BIRD LAKE</text>
+<text fill="#5c647a" font-family="Plus Jakarta Sans" font-size="9" font-weight="700" letter-spacing="1.2" x="45" y="495">TRAVIS HEIGHTS</text>
+<text fill="#3d4a42" font-family="Plus Jakarta Sans" font-size="8" font-weight="600" opacity="0.8" x="28" y="580">Barton Springs</text>
+<!-- Pulse ripple around selected pin -->
+<circle class="animate-ping" cx="218" cy="450" fill="#006948" fill-opacity="0.15" r="32" style="animation-duration: 2.2s;"></circle>
+<circle cx="218" cy="450" fill="#85f8c4" fill-opacity="0.4" r="18"></circle>
+</svg>
+<!-- Top Floating Navigation: Search & Views -->
+<div class="absolute top-3 inset-x-0 px-4 flex flex-col gap-2.5 z-20">
+<!-- Unified Search Bar -->
+<div class="w-full h-12 bg-surface-container-lowest/95 backdrop-blur-xl rounded-full shadow-[0_8px_24px_rgba(11,28,48,0.12)] flex items-center px-2 gap-2">
+<button class="w-9 h-9 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors active:scale-95" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div class="flex-1 flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-[20px] text-primary">near_me</span>
+<input class="w-full bg-transparent font-label-lg text-label-lg text-on-surface font-semibold focus:outline-none truncate cursor-pointer" readonly="" type="text" value="Austin Downtown, TX"/>
+</div>
+<button class="relative w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[19px]">tune</span>
+<span class="absolute -top-1 -right-0.5 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[9px] flex items-center justify-center font-bold shadow-sm">3</span>
+</button>
+</div>
+<!-- Segmented View Mode Controller (Map / List) -->
+<div class="self-center flex items-center bg-surface-container-lowest/90 backdrop-blur-lg p-1 rounded-full shadow-[0_4px_16px_rgba(11,28,48,0.08)]">
+<button class="h-8 px-4 rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center gap-1.5 shadow-sm font-semibold transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">map</span>
+<span>Map</span>
+</button>
+<button class="h-8 px-4 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-1.5 font-semibold transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">format_list_bulleted</span>
+<span>List</span>
+</button>
+</div>
+<!-- Horizontally Scrollable Filter Chips -->
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar -mx-4 px-4 pt-0.5 pb-1">
+<!-- Active Filter: Available -->
+<button class="h-8 px-3 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center gap-1 flex-shrink-0 shadow-sm active:scale-95 transition-all" type="button">
+<span class="w-2 h-2 rounded-full bg-primary-fixed shadow-[0_0_6px_rgba(133,248,196,0.9)] animate-pulse"></span>
+<span>Available</span>
+<span class="material-symbols-outlined text-[14px]">check</span>
+</button>
+<!-- Chip: Level 2 -->
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-md text-label-md font-semibold flex items-center gap-1 flex-shrink-0 shadow-sm hover:bg-surface-container-high active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-tertiary">bolt</span>
+<span>Level 2</span>
+</button>
+<!-- Chip: DC Fast -->
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-md text-label-md font-semibold flex items-center gap-1 flex-shrink-0 shadow-sm hover:bg-surface-container-high active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-secondary">electric_bolt</span>
+<span>DC Fast</span>
+</button>
+<!-- Chip: NACS / Tesla -->
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-md text-label-md font-semibold flex items-center gap-1 flex-shrink-0 shadow-sm hover:bg-surface-container-high active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">ev_station</span>
+<span>NACS</span>
+</button>
+<!-- Chip: Open Now -->
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-md text-label-md font-semibold flex items-center gap-1 flex-shrink-0 shadow-sm hover:bg-surface-container-high active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+<span>Open Now</span>
+</button>
+<!-- Chip: Free Parking -->
+<button class="h-8 px-3 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-md text-label-md font-semibold flex items-center gap-1 flex-shrink-0 shadow-sm hover:bg-surface-container-high active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-tertiary">local_parking</span>
+<span>Free Parking</span>
+</button>
+</div>
+</div>
+<!-- Floating Map Utility Action Controls (Right Column) -->
+<div class="absolute right-3.5 top-36 z-20 flex flex-col gap-2">
+<!-- Re-center Location -->
+<button aria-label="Re-center" class="w-11 h-11 rounded-full bg-surface-container-lowest/95 backdrop-blur-lg text-primary shadow-[0_4px_16px_rgba(11,28,48,0.14)] flex items-center justify-center hover:bg-surface-container active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">my_location</span>
+</button>
+<!-- Map Layer Switcher -->
+<button aria-label="Map Layers" class="w-11 h-11 rounded-full bg-surface-container-lowest/95 backdrop-blur-lg text-on-surface-variant shadow-[0_4px_16px_rgba(11,28,48,0.14)] flex items-center justify-center hover:bg-surface-container active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[22px]">layers</span>
+</button>
+<!-- Zoom Vertical Capsule -->
+<div class="flex flex-col bg-surface-container-lowest/95 backdrop-blur-lg rounded-full shadow-[0_4px_16px_rgba(11,28,48,0.14)] overflow-hidden">
+<button aria-label="Zoom in" class="w-11 h-10 text-on-surface-variant flex items-center justify-center hover:bg-surface-container active:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+<div class="h-[1px] w-6 self-center bg-surface-container"></div>
+<button aria-label="Zoom out" class="w-11 h-10 text-on-surface-variant flex items-center justify-center hover:bg-surface-container active:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">remove</span>
+</button>
+</div>
+</div>
+<!-- Map Interactive Markers Layer -->
+<div class="absolute inset-0 z-10 pointer-events-none">
+<!-- PIN 1: Green Available ($0.28) - Downtown North -->
+<div class="absolute left-20 top-44 pointer-events-auto cursor-pointer transform -translate-x-1/2 -translate-y-full hover:scale-105 active:scale-95 transition-transform">
+<div class="flex flex-col items-center">
+<div class="h-7 px-2.5 rounded-full bg-primary text-on-primary shadow-[0_6px_14px_rgba(0,105,72,0.35)] flex items-center gap-1 font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-[13px] text-primary-fixed">bolt</span>
+<span>$0.28</span>
+</div>
+<div class="w-2.5 h-2.5 bg-primary rotate-45 -mt-1 rounded-xs"></div>
+</div>
+</div>
+<!-- PIN 2: SELECTED Station ($0.32) - Travis Heights South (Highlighted with Halo) -->
+<div class="absolute left-[218px] top-[450px] pointer-events-auto cursor-pointer transform -translate-x-1/2 -translate-y-full z-30 transition-transform">
+<div class="flex flex-col items-center animate-bounce" style="animation-duration: 2s; animation-iteration-count: infinite;">
+<div class="h-9 px-3 rounded-full bg-primary text-on-primary shadow-[0_10px_22px_rgba(0,105,72,0.45)] ring-4 ring-primary-fixed/40 flex items-center gap-1.5 font-label-md text-label-md font-extrabold tracking-tight">
+<div class="w-2.5 h-2.5 rounded-full bg-primary-fixed animate-pulse"></div>
+<span class="material-symbols-outlined text-[16px] text-primary-fixed">ev_station</span>
+<span>$0.30</span>
+</div>
+<div class="w-3.5 h-3.5 bg-primary rotate-45 -mt-1.5 rounded-xs"></div>
+</div>
+</div>
+<!-- PIN 3: Amber Occupied Pin ($0.45, "Ends in 25m") - East Riverside -->
+<div class="absolute right-12 top-72 pointer-events-auto cursor-pointer transform -translate-x-1/2 -translate-y-full hover:scale-105 active:scale-95 transition-transform">
+<div class="flex flex-col items-center">
+<div class="h-7 px-2.5 rounded-full bg-surface-container-lowest text-on-surface shadow-[0_4px_14px_rgba(11,28,48,0.15)] flex items-center gap-1.5 font-label-md text-label-md font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-on-surface">$0.45</span>
+<span class="font-label-sm text-[9px] text-on-secondary-container bg-secondary-container px-1 py-0.5 rounded-full font-semibold">25m</span>
+</div>
+<div class="w-2.5 h-2.5 bg-surface-container-lowest rotate-45 -mt-1 rounded-xs shadow-sm"></div>
+</div>
+</div>
+<!-- PIN 4: Gray Offline / Maintenance Pin - South Lamar -->
+<div class="absolute left-16 bottom-24 pointer-events-auto cursor-pointer transform -translate-x-1/2 -translate-y-full opacity-80 hover:opacity-100 transition-opacity">
+<div class="flex flex-col items-center">
+<div class="h-6 px-2 rounded-full bg-surface-container-high text-on-surface-variant shadow-sm flex items-center gap-1 font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">build_circle</span>
+<span>Offline</span>
+</div>
+<div class="w-2 h-2 bg-surface-container-high rotate-45 -mt-1 rounded-xs"></div>
+</div>
+</div>
+<!-- User Real-Time Current Location Dot -->
+<div class="absolute left-32 top-72 transform -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed-dim/30 flex items-center justify-center animate-ping" style="animation-duration: 2.8s;"></div>
+<div class="absolute inset-1.5 rounded-full bg-tertiary shadow-[0_0_12px_rgba(0,101,119,0.7)] border-2 border-surface-container-lowest"></div>
+</div>
+</div>
+</div>
+<!-- Bottom Drawer Preview Card (Selected Station Snapshot) -->
+<div class="relative w-full -mt-10 z-30 px-3 pb-4">
+<div class="w-full bg-surface-container-lowest rounded-3xl shadow-[0_-8px_32px_rgba(11,28,48,0.14)] p-4 flex flex-col gap-3.5 transition-all">
+<!-- Drawer Pull Handle Bar -->
+<div class="w-10 h-1 rounded-full bg-outline-variant/60 self-center"></div>
+<!-- Primary Content Row: Station Thumbnail & Main Header -->
+<div class="flex gap-3.5 items-start">
+<!-- Driveway Charging Station Thumbnail -->
+<div class="relative w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A modern Austin residential driveway with a polished Level 2 EV charging post, manicured eco-friendly drought-tolerant lawn, solar panels visible on the modern suburban roof, bright Texas sunlight with soft shadows and clean architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkMZv-O1ZzdS0_YU3n80_x0YmskQIDUhKvyfpmzt2Z5DPX1Xhr3i3JpLwkVPBlbdXccoxEevfxTf_01SOVAL70ehqlNevO9Yz5Ah457RtdU1DswkYLK2zSmIIi4Kd2bRGAm3p6Fhj0pcGSxNfPP1A1gbwHEQvNFBsWwxuOVH33eOcWRZXAj0xVe4sVJbMyHqT8BXvP6RpC7ymM55ecwktP7SeyFgga8TFKu_WAmg"/>
+<div class="absolute top-1.5 left-1.5 bg-primary/90 text-on-primary text-[9px] font-label-sm font-bold px-1.5 py-0.5 rounded-md backdrop-blur-sm flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[10px]">solar_power</span>
+<span>Solar</span>
+</div>
+</div>
+<!-- Station Info Meta -->
+<div class="flex-1 min-w-0 flex flex-col gap-1">
+<div class="flex items-center justify-between gap-1">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary">Austin • Travis Heights</span>
+<div class="flex items-center gap-1 bg-surface-container px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-[13px] text-tertiary">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">4.98</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">(42)</span>
+</div>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight truncate">
+            Travis Heights Solar-Powered
+          </h2>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span>Host:</span>
+<span class="font-semibold text-on-surface truncate">Sarah K.</span>
+<span class="material-symbols-outlined text-[15px] text-primary" title="Verified Superhost">verified</span>
+<span class="mx-0.5 text-outline-variant">•</span>
+<span class="text-primary font-semibold truncate">0.8 mi (4m drive)</span>
+</div>
+<!-- Hardware Badges Pill Row -->
+<div class="flex flex-wrap items-center gap-1.5 mt-0.5">
+<span class="h-5 px-2 rounded-full bg-surface-container-high text-on-surface font-label-sm text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-primary">bolt</span>
+              11.5 kW (L2)
+            </span>
+<span class="h-5 px-2 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[11px] font-medium">
+              J1772 &amp; NACS
+            </span>
+</div>
+</div>
+</div>
+<!-- Quick Metrics Bento Bar -->
+<div class="grid grid-cols-2 gap-2 bg-surface-container-low p-2.5 rounded-2xl">
+<div class="flex flex-col px-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold tracking-wider">Pricing</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm text-primary font-extrabold">$0.30</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ kWh</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate mt-0.5">Free driveway parking</span>
+</div>
+<div class="flex flex-col px-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold tracking-wider">Status</span>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Free Now</span>
+</div>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate mt-0.5">Open until 10:00 PM</span>
+</div>
+</div>
+<!-- Action Row: Directions Quick button & Main Reserve CTA -->
+<div class="flex items-center gap-2 pt-0.5">
+<button aria-label="Directions" class="h-12 w-12 rounded-2xl bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center flex-shrink-0 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[22px]">directions</span>
+</button>
+<button class="flex-1 h-12 rounded-2xl bg-gradient-to-r from-primary to-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-[0_8px_20px_rgba(0,105,72,0.32)] flex items-center justify-center gap-2 active:scale-[0.98] transition-all" type="button">
+<span class="material-symbols-outlined text-[20px]">calendar_add_on</span>
+<span>View Details &amp; Reserve</span>
+</button>
+</div>
+</div>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(11,28,48,0.06)]" data-active-classes="text-primary font-bold" id="nav-borrower"><div class="flex justify-around items-center h-16 px-2"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 transition-all duration-200 text-primary font-bold" data-path="explore" href="#"><span class="material-symbols-outlined text-[24px]">explore</span><span class="font-label-sm text-label-sm mt-0.5">Explore</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="bookings" href="#"><span class="material-symbols-outlined text-[24px]">calendar_today</span><span class="font-label-sm text-label-sm mt-0.5">Bookings</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200 relative" data-path="notifications" href="#"><span class="relative"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span></span><span class="font-label-sm text-label-sm mt-0.5">Alerts</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(11,28,48,0.06)] hidden" data-active-classes="text-primary font-bold" id="nav-giver"><div class="flex justify-around items-center h-16 px-2"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Dashboard</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="my-chargers" href="#"><span class="material-symbols-outlined text-[24px]">ev_charger</span><span class="font-label-sm text-label-sm mt-0.5">Chargers</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200 relative" data-path="requests" href="#"><span class="relative"><span class="material-symbols-outlined text-[24px]">inbox</span><span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span></span><span class="font-label-sm text-label-sm mt-0.5">Requests</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="earnings" href="#"><span class="material-symbols-outlined text-[24px]">account_balance_wallet</span><span class="font-label-sm text-label-sm mt-0.5">Earnings</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav><script>const switchBtn=document.getElementById('role-switch-btn');const roleLabel=document.getElementById('role-label');const navBorrower=document.getElementById('nav-borrower');const navGiver=document.getElementById('nav-giver');if(switchBtn){switchBtn.addEventListener('click',()=>{const isBorrower=roleLabel.textContent.trim()==='Borrower';roleLabel.textContent=isBorrower?'Giver':'Borrower';if(isBorrower){navBorrower.classList.add('hidden');navGiver.classList.remove('hidden');}else{navGiver.classList.add('hidden');navBorrower.classList.remove('hidden');}});}</script></body></html>

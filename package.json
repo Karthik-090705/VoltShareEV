@@ -1,0 +1,36 @@
+{
+  "name": "voltshare",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VoltShare - Community EV Charging Discovery and Sharing Ecosystem",
+  "scripts": {
+    "start:backend": "npm --prefix services/backend run dev",
+    "start:admin": "npm --prefix apps/admin-web run dev",
+    "start:mobile": "npm --prefix apps/mobile run start",
+    "start:mobile:web": "npm --prefix apps/mobile run web",
+    "seed": "npm --prefix services/backend run seed",
+    "test:flow": "node test-e2e-workflow.js"
+  },
+  "workspaces": [
+    "shared/types",
+    "services/backend",
+    "apps/admin-web",
+    "apps/mobile"
+  ],
+  "overrides": {
+    "react-native": "0.74.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "keywords": [
+    "ev-charging",
+    "peer-to-peer",
+    "clean-tech",
+    "expo",
+    "react-native",
+    "express",
+    "mongodb"
+  ],
+  "author": "VoltShare Team",
+  "license": "ISC"
+}

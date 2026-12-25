@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;font-family:'Plus Jakarta Sans',sans-serif;-webkit-tap-highlight-color:transparent;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#0b1c30","primary-container":"#00855d","surface":"#f8f9ff","on-tertiary-fixed-variant":"#004e5c","outline-variant":"#bccac0","background":"#f8f9ff","on-secondary":"#ffffff","on-secondary-container":"#5c647a","surface-container-low":"#eff4ff","tertiary":"#006577","on-tertiary-fixed":"#001f26","primary":"#006948","surface-container-lowest":"#ffffff","on-primary-fixed":"#002114","surface-container":"#e5eeff","surface-container-high":"#dce9ff","secondary":"#565e74","secondary-fixed-dim":"#bec6e0","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-secondary-fixed-variant":"#3f465c","surface-variant":"#d3e4fe","error-container":"#ffdad6","on-primary-fixed-variant":"#005137","on-secondary-fixed":"#131b2e","secondary-fixed":"#dae2fd","primary-fixed":"#85f8c4","secondary-container":"#dae2fd","inverse-on-surface":"#eaf1ff","on-primary-container":"#f5fff7","on-error":"#ffffff","inverse-surface":"#213145","surface-bright":"#f8f9ff","inverse-primary":"#68dba9","tertiary-container":"#008096","on-surface":"#0b1c30","tertiary-fixed":"#acedff","on-surface-variant":"#3d4a42","on-tertiary-container":"#f9fdff","surface-tint":"#006c4a","on-error-container":"#93000a","on-primary":"#ffffff","tertiary-fixed-dim":"#4cd7f6","on-tertiary":"#ffffff","primary-fixed-dim":"#68dba9","surface-dim":"#cbdbf5","outline":"#6d7a72"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-lg":"1.5rem","margin":"1rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"2rem","space-sm":"0.5rem"},"fontFamily":{"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-lg":["26px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-full antialiased pt-safe pb-safe"><main class="flex-1 flex flex-col relative w-full bg-surface min-h-screen"><div class="flex flex-col w-full px-margin pb-10">
+<!-- Brand / Welcoming Header -->
+<div class="flex flex-col items-center text-center mt-3 mb-6">
+<div class="relative flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-4 shadow-sm">
+<div class="absolute inset-0 rounded-full bg-primary/20 animate-ping opacity-30"></div>
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-md">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10 text-primary mb-2.5">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Community Power Network</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Welcome to VoltShare</h1>
+<p class="font-body-md text-body-md text-secondary mt-1 max-w-[280px]">
+      Join thousands of EV drivers and station hosts sharing clean energy.
+    </p>
+</div>
+<!-- Segmented Auth Mode Switcher -->
+<div class="relative bg-surface-container-high p-1 rounded-xl flex items-center mb-6">
+<div class="absolute left-1 top-1 bottom-1 w-[calc(50%-4px)] bg-surface-container-lowest rounded-lg shadow-sm transition-all duration-300 ease-out" id="auth-indicator"></div>
+<button class="relative z-10 w-1/2 py-2.5 text-center font-label-lg text-label-lg text-on-surface transition-colors" id="tab-signin" onclick="switchAuthTab('signin')" type="button">
+      Sign In
+    </button>
+<button class="relative z-10 w-1/2 py-2.5 text-center font-label-lg text-label-lg text-secondary transition-colors" id="tab-signup" onclick="switchAuthTab('signup')" type="button">
+      Create Account
+    </button>
+</div>
+<!-- Role Selection Group -->
+<div class="flex flex-col gap-2.5 mb-6">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-secondary">Select Your Primary Role</span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">Switch anytime</span>
+</div>
+<div class="grid grid-cols-1 gap-2.5">
+<!-- Role Option 1: Driver / Borrower -->
+<div class="role-card relative bg-surface-container-lowest p-3.5 rounded-xl cursor-pointer shadow-md transition-all duration-200" id="role-borrower" onclick="selectRole('borrower')">
+<div class="selection-indicator absolute -inset-0.5 rounded-xl bg-primary/25 pointer-events-none transition-opacity duration-200"></div>
+<div class="relative flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="role-icon-box w-11 h-11 rounded-lg bg-primary text-on-primary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Charger Borrower</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary/10 text-primary font-semibold">Driver</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary mt-0.5">I want to discover &amp; charge my vehicle</span>
+</div>
+</div>
+<div class="check-pill flex items-center justify-center w-6 h-6 rounded-full bg-primary text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-base font-bold">check</span>
+</div>
+</div>
+</div>
+<!-- Role Option 2: Host / Giver -->
+<div class="role-card relative bg-surface-container-lowest p-3.5 rounded-xl cursor-pointer shadow-sm transition-all duration-200 opacity-85 hover:opacity-100" id="role-giver" onclick="selectRole('giver')">
+<div class="selection-indicator absolute -inset-0.5 rounded-xl bg-primary/25 pointer-events-none opacity-0 transition-opacity duration-200"></div>
+<div class="relative flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="role-icon-box w-11 h-11 rounded-lg bg-surface-container text-secondary flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-2xl">ev_station</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Charger Giver</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-tertiary/10 text-tertiary font-semibold">Host</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary mt-0.5">I want to share &amp; monetize my charger</span>
+</div>
+</div>
+<div class="check-pill hidden items-center justify-center w-6 h-6 rounded-full bg-primary text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-base font-bold">check</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Form Fields -->
+<form class="flex flex-col gap-3.5 mb-6" onsubmit="event.preventDefault();">
+<!-- Extra field for sign up mode (hidden initially) -->
+<div class="hidden flex-col gap-1.5" id="field-name">
+<label class="font-label-md text-label-md text-on-surface-variant px-1">Full Name</label>
+<div class="flex items-center px-3.5 bg-surface-container-high rounded-xl h-12 focus-within:bg-surface-container-lowest focus-within:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary mr-2.5 text-xl">person</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-secondary/60 focus:outline-none" placeholder="Alex Morgan" type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface-variant px-1">Email Address</label>
+<div class="flex items-center px-3.5 bg-surface-container-high rounded-xl h-12 focus-within:bg-surface-container-lowest focus-within:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary mr-2.5 text-xl">mail</span>
+<input autocomplete="email" class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-secondary/60 focus:outline-none" inputmode="email" placeholder="alex@voltshare.eco" type="email"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between px-1">
+<label class="font-label-md text-label-md text-on-surface-variant">Password</label>
+<button class="font-label-md text-label-md text-primary font-semibold hover:underline" id="btn-forgot-password" type="button">
+          Forgot Password?
+        </button>
+</div>
+<div class="flex items-center px-3.5 bg-surface-container-high rounded-xl h-12 focus-within:bg-surface-container-lowest focus-within:shadow-md transition-all">
+<span class="material-symbols-outlined text-secondary mr-2.5 text-xl">lock</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-secondary/60 focus:outline-none" id="password-input" placeholder="Minimum 8 characters" type="password"/>
+<button class="p-1.5 text-secondary hover:text-on-surface focus:outline-none flex items-center justify-center" onclick="togglePasswordVisibility()" type="button">
+<span class="material-symbols-outlined text-xl" id="pwd-eye-icon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Primary Action Button -->
+<button class="mt-2 w-full h-[52px] bg-gradient-to-r from-primary-container to-primary text-on-primary font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform" type="submit">
+<span id="submit-label">Continue to VoltShare</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+</form>
+<!-- Divider -->
+<div class="relative flex items-center justify-center mb-6">
+<div class="w-full h-px bg-surface-container-highest"></div>
+<span class="absolute px-3 bg-surface font-label-sm text-label-sm uppercase tracking-wider text-secondary">
+      or continue with
+    </span>
+</div>
+<!-- Social Sign In Stack -->
+<div class="flex flex-col gap-2.5 mb-8">
+<!-- Google Button -->
+<button class="w-full h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center gap-3 px-4 shadow-sm active:scale-[0.98] transition-all" type="button">
+<svg class="w-5 h-5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z" fill="#EA4335"></path>
+</svg>
+<span class="font-label-lg text-label-lg text-on-surface">Continue with Google</span>
+</button>
+<!-- Phone Number Button -->
+<div class="flex flex-col gap-1.5">
+<button class="w-full h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center gap-3 px-4 shadow-sm active:scale-[0.98] transition-all" type="button">
+<span class="material-symbols-outlined text-secondary text-xl">phone_iphone</span>
+<span class="font-label-lg text-label-lg text-on-surface">Continue with Phone Number</span>
+</button>
+<div class="flex items-center justify-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-xs">verified_user</span>
+<span class="font-body-sm text-body-sm">Instant SMS verification code (no password required)</span>
+</div>
+</div>
+</div>
+<!-- Trust & Community Metrics Bento Strip -->
+<div class="grid grid-cols-2 gap-2.5 mb-6">
+<div class="bg-surface-container-low p-3 rounded-xl flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-primary/15 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">eco</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">14.2 GWh</span>
+<span class="font-label-sm text-label-sm text-secondary">Clean Power Shared</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-3 rounded-xl flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-lg bg-tertiary/15 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">100% Host</span>
+<span class="font-label-sm text-label-sm text-secondary">Verified Chargers</span>
+</div>
+</div>
+</div>
+<!-- Footer Disclaimer -->
+<p class="text-center font-body-sm text-body-sm text-secondary px-2">
+    By continuing, you agree to VoltShare's 
+    <a class="text-on-surface underline font-semibold" href="#">Terms of Service</a>, 
+    <a class="text-on-surface underline font-semibold" href="#">Privacy Policy</a>, and 
+    <a class="text-on-surface underline font-semibold" href="#">Host Energy Guidelines</a>.
+  </p>
+</div>
+<script>
+  let currentAuthMode = 'signin';
+  let selectedUserRole = 'borrower';
+
+  function switchAuthTab(mode) {
+    currentAuthMode = mode;
+    const indicator = document.getElementById('auth-indicator');
+    const tabSignIn = document.getElementById('tab-signin');
+    const tabSignUp = document.getElementById('tab-signup');
+    const nameField = document.getElementById('field-name');
+    const submitLabel = document.getElementById('submit-label');
+    const forgotBtn = document.getElementById('btn-forgot-password');
+
+    if (mode === 'signup') {
+      indicator.style.transform = 'translateX(calc(100% + 4px))';
+      tabSignUp.classList.add('text-on-surface');
+      tabSignUp.classList.remove('text-secondary');
+      tabSignIn.classList.remove('text-on-surface');
+      tabSignIn.classList.add('text-secondary');
+      
+      nameField.classList.remove('hidden');
+      nameField.classList.add('flex');
+      forgotBtn.classList.add('opacity-0', 'pointer-events-none');
+      submitLabel.textContent = 'Create VoltShare Account';
+    } else {
+      indicator.style.transform = 'translateX(0)';
+      tabSignIn.classList.add('text-on-surface');
+      tabSignIn.classList.remove('text-secondary');
+      tabSignUp.classList.remove('text-on-surface');
+      tabSignUp.classList.add('text-secondary');
+      
+      nameField.classList.add('hidden');
+      nameField.classList.remove('flex');
+      forgotBtn.classList.remove('opacity-0', 'pointer-events-none');
+      submitLabel.textContent = 'Continue to VoltShare';
+    }
+  }
+
+  function selectRole(role) {
+    selectedUserRole = role;
+    const borrowerCard = document.getElementById('role-borrower');
+    const giverCard = document.getElementById('role-giver');
+
+    const borrowerIndicator = borrowerCard.querySelector('.selection-indicator');
+    const giverIndicator = giverCard.querySelector('.selection-indicator');
+
+    const borrowerCheck = borrowerCard.querySelector('.check-pill');
+    const giverCheck = giverCard.querySelector('.check-pill');
+
+    const borrowerIcon = borrowerCard.querySelector('.role-icon-box');
+    const giverIcon = giverCard.querySelector('.role-icon-box');
+
+    if (role === 'borrower') {
+      borrowerIndicator.classList.remove('opacity-0');
+      giverIndicator.classList.add('opacity-0');
+
+      borrowerCheck.classList.remove('hidden');
+      borrowerCheck.classList.add('flex');
+      giverCheck.classList.remove('flex');
+      giverCheck.classList.add('hidden');
+
+      borrowerIcon.classList.remove('bg-surface-container', 'text-secondary');
+      borrowerIcon.classList.add('bg-primary', 'text-on-primary');
+
+      giverIcon.classList.add('bg-surface-container', 'text-secondary');
+      giverIcon.classList.remove('bg-primary', 'text-on-primary');
+
+      borrowerCard.classList.remove('opacity-85');
+      giverCard.classList.add('opacity-85');
+    } else {
+      giverIndicator.classList.remove('opacity-0');
+      borrowerIndicator.classList.add('opacity-0');
+
+      giverCheck.classList.remove('hidden');
+      giverCheck.classList.add('flex');
+      borrowerCheck.classList.remove('flex');
+      borrowerCheck.classList.add('hidden');
+
+      giverIcon.classList.remove('bg-surface-container', 'text-secondary');
+      giverIcon.classList.add('bg-primary', 'text-on-primary');
+
+      borrowerIcon.classList.add('bg-surface-container', 'text-secondary');
+      borrowerIcon.classList.remove('bg-primary', 'text-on-primary');
+
+      giverCard.classList.remove('opacity-85');
+      borrowerCard.classList.add('opacity-85');
+    }
+  }
+
+  function togglePasswordVisibility() {
+    const input = document.getElementById('password-input');
+    const icon = document.getElementById('pwd-eye-icon');
+    if (input.type === 'password') {
+      input.type = 'text';
+      icon.textContent = 'visibility_off';
+    } else {
+      input.type = 'password';
+      icon.textContent = 'visibility';
+    }
+  }
+</script></main></body></html>

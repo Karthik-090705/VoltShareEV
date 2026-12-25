@@ -1,0 +1,13 @@
+{
+  "name": "@voltshare/types",
+  "version": "1.0.0",
+  "description": "Shared TypeScript definitions for VoltShare",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

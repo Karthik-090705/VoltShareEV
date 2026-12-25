@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;min-height:100%;font-family:'Plus Jakarta Sans',sans-serif;-webkit-tap-highlight-color:transparent;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-background":"#0b1c30","primary-container":"#00855d","surface":"#f8f9ff","on-tertiary-fixed-variant":"#004e5c","outline-variant":"#bccac0","background":"#f8f9ff","on-secondary":"#ffffff","on-secondary-container":"#5c647a","surface-container-low":"#eff4ff","tertiary":"#006577","on-tertiary-fixed":"#001f26","primary":"#006948","surface-container-lowest":"#ffffff","on-primary-fixed":"#002114","surface-container":"#e5eeff","surface-container-high":"#dce9ff","secondary":"#565e74","secondary-fixed-dim":"#bec6e0","error":"#ba1a1a","surface-container-highest":"#d3e4fe","on-secondary-fixed-variant":"#3f465c","surface-variant":"#d3e4fe","error-container":"#ffdad6","on-primary-fixed-variant":"#005137","on-secondary-fixed":"#131b2e","secondary-fixed":"#dae2fd","primary-fixed":"#85f8c4","secondary-container":"#dae2fd","inverse-on-surface":"#eaf1ff","on-primary-container":"#f5fff7","on-error":"#ffffff","inverse-surface":"#213145","surface-bright":"#f8f9ff","inverse-primary":"#68dba9","tertiary-container":"#008096","on-surface":"#0b1c30","tertiary-fixed":"#acedff","on-surface-variant":"#3d4a42","on-tertiary-container":"#f9fdff","surface-tint":"#006c4a","on-error-container":"#93000a","on-primary":"#ffffff","tertiary-fixed-dim":"#4cd7f6","on-tertiary":"#ffffff","primary-fixed-dim":"#68dba9","surface-dim":"#cbdbf5","outline":"#6d7a72"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-md":"1rem","space-lg":"1.5rem","margin":"1rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"2rem","space-sm":"0.5rem"},"fontFamily":{"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"]},"fontSize":{"headline-lg":["26px",{"lineHeight":"34px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.04em","fontWeight":"700"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.03em","fontWeight":"800"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-full antialiased selection:bg-primary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_12px_rgba(11,28,48,0.06)]"><div class="h-20 px-4 flex items-center justify-between gap-2"><div class="flex items-center gap-2 min-w-0"><img alt="VoltShare Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrCAyXY-ah_vUuuwTQEqKSb__AE-f9gOnKv2m82G-w4THs8ydGEKz_nqBkPc3vnjyj33tH6PfNqvO8M-fv5szzRtqWYn2GbTOeKeXO-lEG79BQ1pbQtvLsJ-lDoq8eE5XwrSVzqHPIBmiBfs70h4uQkbVTH6gU1gqISOzpfHR3NAh4N9_TAxMo9nPj9ltJ3TCXkkhwyF8MxxEl9V5HipK6DLajG6lMb0m23_SrdviRo"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm text-primary tracking-wider uppercase leading-none font-bold">VoltShare</span><span class="font-headline-sm text-headline-sm text-on-surface truncate leading-tight">Home</span></div></div><div class="flex items-center gap-2 flex-shrink-0"><button class="h-9 px-3 rounded-full bg-surface-container flex items-center gap-1.5 shadow-[inset_0_1px_2px_rgba(11,28,48,0.05)] hover:bg-surface-container-high transition-colors" id="role-switch-btn" type="button"><span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(0,105,72,0.6)] animate-pulse"></span><span class="font-label-md text-label-md text-on-surface font-semibold" id="role-label">Borrower</span><span class="material-symbols-outlined text-[16px] text-on-surface-variant">swap_horiz</span></button><button class="w-11 h-11 flex items-center justify-center rounded-full active:scale-95 transition-transform" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-container/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhV8UYTkk_AWYfl4nemo0acNdTmKqiJG9g8kZo0PTlPQBw-roX8gKozWV608W8pTGVhN__5aw9j2sEuc4h99RqOPelpPGXsUwwXycGSfCbZUZjqYDvu7WkXR6bCAOFKKhPx8iGLMtOJmJW9xSuik1HAwC32ZuzAmRpZPByziFEJw3PFV3UybnW5GpxSw_66CDQsi2Gvh1gdzs3H5IsOcnewo2Siv-i3HwWNfWbRQ"/></button></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full px-4 pt-2 pb-8 gap-5">
+<!-- Top Greeting & Vehicle Status -->
+<section class="flex flex-col gap-1.5">
+<div class="inline-flex items-center gap-2 self-start px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant shadow-sm">
+<span class="material-symbols-outlined text-[15px] text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-sm text-label-sm font-semibold tracking-normal text-on-surface">Downtown Austin, TX (Within 5 mi)</span>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Good morning, Elena 👋</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Ready to charge your <span class="font-semibold text-primary">Tesla Model 3</span>?</p>
+</div>
+<div class="flex flex-col items-end justify-center px-3 py-1.5 rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span class="font-label-lg text-label-lg font-bold">64%</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">~182 mi left</span>
+</div>
+</div>
+</section>
+<!-- Search & Hardware Filter Bar -->
+<section class="flex items-center gap-2">
+<div class="flex-1 flex items-center h-12 px-3.5 rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(11,28,48,0.04)] focus-within:shadow-[0_0_0_2px_#006948] transition-all">
+<span class="material-symbols-outlined text-primary text-[22px] flex-shrink-0">search</span>
+<input class="w-full bg-transparent px-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none" id="station-search-input" placeholder="Find charging stations near you..." type="text"/>
+<button aria-label="Clear query" class="w-7 h-7 hidden items-center justify-center rounded-full hover:bg-surface-container text-on-surface-variant transition-colors" id="clear-search-btn" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<button aria-label="Filters" class="w-12 h-12 flex items-center justify-center rounded-2xl bg-surface-container-lowest text-on-surface shadow-[0_4px_16px_rgba(11,28,48,0.04)] hover:bg-surface-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[22px] text-primary">tune</span>
+</button>
+</section>
+<!-- Filter Pills Carousel -->
+<section class="overflow-x-auto -mx-4 px-4 flex items-center gap-2 no-scrollbar py-0.5" id="chip-container">
+<button class="filter-chip h-8 px-3.5 rounded-full font-label-md text-label-md font-semibold transition-all whitespace-nowrap bg-primary text-on-primary shadow-sm" data-active="true" type="button">
+      All Stations
+    </button>
+<button class="filter-chip h-8 px-3.5 rounded-full font-label-md text-label-md font-semibold transition-all whitespace-nowrap bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-active="false" type="button">
+      Available Now
+    </button>
+<button class="filter-chip h-8 px-3.5 rounded-full font-label-md text-label-md font-semibold transition-all whitespace-nowrap bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-active="false" type="button">
+      DC Fast (50kW+)
+    </button>
+<button class="filter-chip h-8 px-3.5 rounded-full font-label-md text-label-md font-semibold transition-all whitespace-nowrap bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-active="false" type="button">
+      Supercharger / NACS
+    </button>
+<button class="filter-chip h-8 px-3.5 rounded-full font-label-md text-label-md font-semibold transition-all whitespace-nowrap bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-active="false" type="button">
+      Level 2 (AC)
+    </button>
+<button class="filter-chip h-8 px-3.5 rounded-full font-label-md text-label-md font-semibold transition-all whitespace-nowrap bg-surface-container text-on-surface-variant hover:bg-surface-container-high" data-active="false" type="button">
+      &lt; $0.35/kWh
+    </button>
+</section>
+<!-- Dual Hero Action Cards (Find & Host) -->
+<section class="grid grid-cols-1 gap-3.5">
+<!-- Card 1: Find a Charger -->
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-primary-container via-primary to-on-primary-fixed-variant p-4 text-on-primary shadow-lg shadow-primary/20 flex flex-col justify-between min-h-[148px]">
+<div class="absolute -right-6 -bottom-6 w-36 h-36 rounded-full bg-primary-fixed/15 blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between relative z-10">
+<div class="space-y-1 max-w-[210px]">
+<div class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-white/20 backdrop-blur-md text-[10px] font-bold uppercase tracking-wider text-on-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-fixed animate-ping"></span>
+            8 Active Nearby
+          </div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-primary leading-tight">Find a Charger</h2>
+<p class="font-body-sm text-body-sm text-primary-fixed/90">Instant unlock at verified neighbor garages.</p>
+</div>
+<div class="w-12 h-12 rounded-2xl bg-white/15 backdrop-blur-md flex items-center justify-center text-primary-fixed shadow-inner flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">ev_station</span>
+</div>
+</div>
+<div class="pt-3 relative z-10 flex items-center justify-between">
+<button class="h-10 px-5 rounded-xl bg-surface-container-lowest text-primary font-label-md text-label-md font-bold shadow-md hover:bg-surface-container-low active:scale-95 transition-transform flex items-center gap-1.5" type="button">
+<span>Search Now</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+<span class="font-label-sm text-label-sm text-white/80">From $0.24/kWh</span>
+</div>
+</div>
+<!-- Card 2: Share Your Charger -->
+<div class="relative overflow-hidden rounded-2xl bg-inverse-surface p-4 text-inverse-on-surface shadow-md flex flex-col justify-between min-h-[136px]">
+<div class="absolute -right-4 -top-4 w-28 h-28 rounded-full bg-tertiary-container/20 blur-xl pointer-events-none"></div>
+<div class="flex items-start justify-between relative z-10">
+<div class="space-y-1 max-w-[210px]">
+<div class="inline-flex items-center gap-1 text-[11px] font-semibold text-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">monetization_on</span>
+<span>Host Earnings</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-inverse-on-surface leading-tight">Share Your Charger</h2>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/80">Earn up to <strong class="text-tertiary-fixed font-bold">$350/mo</strong> passively.</p>
+</div>
+<div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-tertiary-fixed flex-shrink-0">
+<span class="material-symbols-outlined text-[28px]">home_repair_service</span>
+</div>
+</div>
+<div class="pt-3 relative z-10 flex items-center justify-between">
+<button class="h-9 px-4 rounded-xl bg-surface-container-highest/20 hover:bg-surface-container-highest/30 text-white font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5 backdrop-blur-sm" id="card-switch-host-btn" type="button">
+<span>Switch to Host</span>
+<span class="material-symbols-outlined text-[16px]">swap_horiz</span>
+</button>
+<div class="flex items-center gap-1 font-label-sm text-label-sm text-tertiary-fixed">
+<span class="material-symbols-outlined text-[14px]">format_image_left</span>
+<span>$1M Insured</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Map Preview Card -->
+<section class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">Coverage Map</span>
+<button class="font-label-md text-label-md text-primary font-bold hover:underline flex items-center gap-0.5" type="button">
+<span>Expand</span>
+<span class="material-symbols-outlined text-[16px]">open_in_full</span>
+</button>
+</div>
+<div class="relative w-full h-52 rounded-2xl overflow-hidden shadow-sm bg-surface-container">
+<!-- Simulated Location Map Canvas -->
+<div class="w-full h-full bg-cover bg-center" data-alt="A clean top-down architectural aerial map schematic of downtown Austin streets with emerald green route paths, subtle urban geometry, soft ambient daylight, modern clean tech style." data-location="Downtown Austin, TX" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCl1t-IDvBVyIfsW0Fct73pDOQnWKvml_HybDEfCpaCnE4tkf9fxyXxc_tH6wLRmNK-n_QB36czDuxCe0fpodNCZI2BPRVnZN9Glj27n27VdtHqJdBshpDBz9D_pfKRQD_cTJVTzNu18zWdZ4e_n3z6xgc4U07gpM4Aco4cGXBmon5Iit1kF-vo5Ws47T5AcJ4TcdJ0f0mrDc1c7n0QVjybXrWa05MYMpiX5qlikA');"></div>
+<!-- Gradient Scrim overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/10 pointer-events-none"></div>
+<!-- Dynamic Station Pins Simulated -->
+<!-- Pin 1 -->
+<div class="absolute top-12 left-1/4 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center cursor-pointer group">
+<div class="px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">bolt</span>
+<span>$0.28</span>
+</div>
+<div class="w-2.5 h-2.5 bg-primary rotate-45 -mt-1 shadow-xs"></div>
+</div>
+<!-- Pin 2 (Selected/Pulsing) -->
+<div class="absolute top-24 right-1/3 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center cursor-pointer">
+<div class="relative flex items-center justify-center">
+<div class="absolute w-7 h-7 rounded-full bg-primary/40 animate-ping"></div>
+<div class="relative px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold shadow-md flex items-center gap-1 border-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span>$0.42 DC</span>
+</div>
+</div>
+<div class="w-2.5 h-2.5 bg-surface-container-lowest rotate-45 -mt-1"></div>
+</div>
+<!-- Pin 3 -->
+<div class="absolute bottom-14 left-1/3 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center cursor-pointer opacity-90">
+<div class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-semibold shadow-md flex items-center gap-1">
+<span>$0.25</span>
+</div>
+<div class="w-2 h-2 bg-surface-container-lowest rotate-45 -mt-1"></div>
+</div>
+<!-- Pin 4 -->
+<div class="absolute top-8 right-8 transform -translate-x-1/2 -translate-y-1/2 flex flex-col items-center cursor-pointer opacity-90">
+<div class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-semibold shadow-md flex items-center gap-1">
+<span>$0.30</span>
+</div>
+<div class="w-2 h-2 bg-surface-container-lowest rotate-45 -mt-1"></div>
+</div>
+<!-- Map Floating Controls & Action Link -->
+<div class="absolute right-2.5 top-2.5 flex flex-col gap-1.5">
+<button aria-label="Zoom in" class="w-8 h-8 rounded-xl bg-surface-container-lowest/95 backdrop-blur-md shadow-md text-on-surface flex items-center justify-center active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+<button aria-label="Zoom out" class="w-8 h-8 rounded-xl bg-surface-container-lowest/95 backdrop-blur-md shadow-md text-on-surface flex items-center justify-center active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+</div>
+<!-- Bottom Tap Prompt -->
+<div class="absolute bottom-2.5 inset-x-2.5 flex items-center justify-between px-3 py-2 rounded-xl bg-surface-container-lowest/90 backdrop-blur-md shadow-md text-on-surface">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-primary">my_location</span>
+<span class="font-label-md text-label-md font-semibold">Downtown Central (12 plugs)</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">View Interactive Map →</span>
+</div>
+</div>
+</section>
+<!-- Nearby Available Stations Feed -->
+<section class="flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Available Nearby</h2>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-bold">Live</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-bold hover:underline" type="button">See all (14)</button>
+</div>
+<!-- Station Card 1 -->
+<article class="flex flex-col p-4 rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(11,28,48,0.05)] hover:shadow-md transition-shadow gap-3.5">
+<!-- Top meta info -->
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Portrait photo of smiling host David M wearing casual jacket in front of a modern solar-paneled Austin home garage in warm natural morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc38Yf5qwyZYS_fGZJ3lKGaM0pgMwX57ueAhp9F1UuCmWiJAAzS-RENHzJ_Uyup5se4qN9gbUP2JdLNcuockJUGYiSBUKra56A5QiXI2vJ0s8r1KjpigGwTts1F1Qvt_g_gGFe8yHxF0Y_FcROAMpzkZmXz0oIqEr2RHQ2V9QTP8o1XDxDKMom8cPNLqXscnoz4Pactj9htvaNDPSOJLVnSx1mR5LWCigepF8f-Q"/>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">Oakwood Residential L2</h3>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="font-medium text-on-surface">David M.</span>
+<span>•</span>
+<span class="flex items-center text-amber-500 font-semibold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                4.9
+              </span>
+<span>(42)</span>
+</div>
+</div>
+</div>
+<!-- Status Badge -->
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 font-label-sm text-label-sm font-bold flex-shrink-0">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+          Available Now
+        </span>
+</div>
+<!-- Station Specs Bento Tags -->
+<div class="grid grid-cols-3 gap-2 py-1">
+<div class="flex flex-col p-2 rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Distance</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">0.6 mi</span>
+</div>
+<div class="flex flex-col p-2 rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Power</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">9.6 kW</span>
+</div>
+<div class="flex flex-col p-2 rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Rate</span>
+<span class="font-label-lg text-label-lg font-bold text-primary">$0.28<span class="font-normal text-[11px] text-on-surface-variant">/kWh</span></span>
+</div>
+</div>
+<!-- Connectors & CTA -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-semibold text-on-surface">NACS (Tesla)</span>
+<span class="px-2 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-semibold text-on-surface">J1772</span>
+</div>
+<button class="h-10 px-4 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm hover:bg-primary-container active:scale-95 transition-all flex items-center gap-1" type="button">
+<span>Reserve</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</article>
+<!-- Station Card 2 -->
+<article class="flex flex-col p-4 rounded-2xl bg-surface-container-lowest shadow-[0_4px_16px_rgba(11,28,48,0.05)] hover:shadow-md transition-shadow gap-3.5">
+<!-- Top meta info -->
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover shadow-sm" data-alt="Portrait photograph of host Marcus T wearing a green polo shirt standing outside an eco-friendly commercial lot in Downtown Austin on a clear day." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXdFEuCnSrqRc9S9dspKxXjn_Kdw5iDcluCje6ZPL_8-5mR4ld1BGk9SXViVTGpKLfSUmAp6Czz1IrZg_Lx4Fl1_I6PSv2qLEGvkRB7GgEeVcz64WV2b8k-uD9xpSDKxvlC-bqphAAv0YqCNnmIOwM6ZTVTbg5X4bbHnGtYKB5D5jJ2TbU3A7QV1M-PbSk3uPtqQaqLH5IDmhLq7YHnSsbY9q4oBhSdRiUIkAzHw"/>
+<div class="min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">GreenPoint Fast Charger</h3>
+<div class="flex items-center gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<span class="font-medium text-on-surface">Marcus T.</span>
+<span>•</span>
+<span class="flex items-center text-amber-500 font-semibold">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                4.8
+              </span>
+<span>(88)</span>
+</div>
+</div>
+</div>
+<!-- Amber Status Badge -->
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 font-label-sm text-label-sm font-bold flex-shrink-0">
+<span class="w-2 h-2 rounded-full bg-amber-500"></span>
+          In 15 mins
+        </span>
+</div>
+<!-- Station Specs Bento Tags -->
+<div class="grid grid-cols-3 gap-2 py-1">
+<div class="flex flex-col p-2 rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Distance</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">1.2 mi</span>
+</div>
+<div class="flex flex-col p-2 rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Power</span>
+<span class="font-label-lg text-label-lg font-bold text-tertiary">50 kW DC</span>
+</div>
+<div class="flex flex-col p-2 rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Rate</span>
+<span class="font-label-lg text-label-lg font-bold text-on-surface">$0.42<span class="font-normal text-[11px] text-on-surface-variant">/kWh</span></span>
+</div>
+</div>
+<!-- Connectors & CTA -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-semibold text-on-surface">CCS</span>
+<span class="px-2 py-1 rounded-lg bg-surface-container font-label-sm text-label-sm font-semibold text-on-surface">NACS / Tesla</span>
+</div>
+<button class="h-10 px-4 rounded-xl bg-surface-container text-on-surface font-label-md text-label-md font-bold shadow-xs hover:bg-surface-container-high active:scale-95 transition-all flex items-center gap-1" type="button">
+<span>Queue Up</span>
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+</button>
+</div>
+</article>
+</section>
+<!-- Community Micro-Banner -->
+<section class="flex items-center justify-between p-3.5 rounded-2xl bg-surface-container-low text-on-surface shadow-xs">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">energy_savings_leaf</span>
+</div>
+<div>
+<p class="font-label-md text-label-md font-bold leading-tight">100% Clean Grid Certified</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">All neighborhood plugs run on local solar &amp; wind.</p>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple search input handling & filter button interactions
+  const searchInput = document.getElementById('station-search-input');
+  const clearBtn = document.getElementById('clear-search-btn');
+
+  if (searchInput && clearBtn) {
+    searchInput.addEventListener('input', (e) => {
+      if (e.target.value.trim().length > 0) {
+        clearBtn.classList.remove('hidden');
+        clearBtn.classList.add('flex');
+      } else {
+        clearBtn.classList.add('hidden');
+        clearBtn.classList.remove('flex');
+      }
+    });
+
+    clearBtn.addEventListener('click', () => {
+      searchInput.value = '';
+      clearBtn.classList.add('hidden');
+      clearBtn.classList.remove('flex');
+      searchInput.focus();
+    });
+  }
+
+  // Filter chips single/multi select toggle
+  const chips = document.querySelectorAll('.filter-chip');
+  chips.forEach((chip) => {
+    chip.addEventListener('click', () => {
+      const isAll = chip.textContent.trim() === 'All Stations';
+      if (isAll) {
+        chips.forEach((c) => {
+          c.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          c.classList.add('bg-surface-container', 'text-on-surface-variant');
+          c.setAttribute('data-active', 'false');
+        });
+        chip.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        chip.setAttribute('data-active', 'true');
+      } else {
+        const allBtn = chips[0];
+        allBtn.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        allBtn.classList.add('bg-surface-container', 'text-on-surface-variant');
+        allBtn.setAttribute('data-active', 'false');
+
+        const active = chip.getAttribute('data-active') === 'true';
+        if (active) {
+          chip.setAttribute('data-active', 'false');
+          chip.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          chip.classList.add('bg-surface-container', 'text-on-surface-variant');
+        } else {
+          chip.setAttribute('data-active', 'true');
+          chip.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+          chip.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        }
+      }
+    });
+  });
+
+  // Host switch delegate for hero card
+  const heroHostBtn = document.getElementById('card-switch-host-btn');
+  const roleSwitchTop = document.getElementById('role-switch-btn');
+  if (heroHostBtn && roleSwitchTop) {
+    heroHostBtn.addEventListener('click', () => {
+      roleSwitchTop.click();
+    });
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(11,28,48,0.06)]" data-active-classes="text-primary font-bold" id="nav-borrower"><div class="flex justify-around items-center h-16 px-2"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 transition-all duration-200 text-primary font-bold" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="explore" href="#"><span class="material-symbols-outlined text-[24px]">explore</span><span class="font-label-sm text-label-sm mt-0.5">Explore</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="bookings" href="#"><span class="material-symbols-outlined text-[24px]">calendar_today</span><span class="font-label-sm text-label-sm mt-0.5">Bookings</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200 relative" data-path="notifications" href="#"><span class="relative"><span class="material-symbols-outlined text-[24px]">notifications</span><span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span></span><span class="font-label-sm text-label-sm mt-0.5">Alerts</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(11,28,48,0.06)] hidden" data-active-classes="text-primary font-bold" id="nav-giver"><div class="flex justify-around items-center h-16 px-2"><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[24px]">grid_view</span><span class="font-label-sm text-label-sm mt-0.5">Dashboard</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="my-chargers" href="#"><span class="material-symbols-outlined text-[24px]">ev_charger</span><span class="font-label-sm text-label-sm mt-0.5">Chargers</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200 relative" data-path="requests" href="#"><span class="relative"><span class="material-symbols-outlined text-[24px]">inbox</span><span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span></span><span class="font-label-sm text-label-sm mt-0.5">Requests</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="earnings" href="#"><span class="material-symbols-outlined text-[24px]">account_balance_wallet</span><span class="font-label-sm text-label-sm mt-0.5">Earnings</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="profile" href="#"><span class="material-symbols-outlined text-[24px]">person</span><span class="font-label-sm text-label-sm mt-0.5">Profile</span></a></div></nav><script>const switchBtn=document.getElementById('role-switch-btn');const roleLabel=document.getElementById('role-label');const navBorrower=document.getElementById('nav-borrower');const navGiver=document.getElementById('nav-giver');if(switchBtn){switchBtn.addEventListener('click',()=>{const isBorrower=roleLabel.textContent.trim()==='Borrower';roleLabel.textContent=isBorrower?'Giver':'Borrower';if(isBorrower){navBorrower.classList.add('hidden');navGiver.classList.remove('hidden');}else{navGiver.classList.add('hidden');navBorrower.classList.remove('hidden');}});}</script></body></html>
