@@ -114,9 +114,9 @@ PORT=5000
 NODE_ENV=development
 # Leave blank to use instant embedded in-memory MongoDB, or provide your Atlas URI:
 MONGODB_URI=
-JWT_SECRET=voltshare_jwt_ultra_secure_secret_token_2026_dev
-RAZORPAY_KEY_ID=rzp_test_voltshare_2026
-RAZORPAY_KEY_SECRET=voltshare_rzp_mock_secret_key_prod
+JWT_SECRET=YOUR_SECRET_KEY
+RAZORPAY_KEY_ID=RZP_TEST_KEYID
+RAZORPAY_KEY_SECRET=RZP_SECRET_KEY
 ```
 
 ### 3. Install Dependencies & Seed Database
